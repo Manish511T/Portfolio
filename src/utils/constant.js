@@ -1,0 +1,1 @@
+export const RESUME_URL = "https://drive.google.com/file/d/1zVdNI4Uso7UCKvpLXwAh8wt1BV8lyQP7/view?usp=sharing"
